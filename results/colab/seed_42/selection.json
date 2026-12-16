@@ -1,0 +1,88 @@
+{
+  "selected_model": "neural_text",
+  "best_unimodal": "neural_text",
+  "fusion_model": "neural_fusion",
+  "models": {
+    "logistic_video": {
+      "validation_macro_f1": 1.0,
+      "validation_accuracy": 1.0,
+      "validation_log_loss": 0.025870626699656105,
+      "seconds": 0.08166670799255371
+    },
+    "logistic_audio": {
+      "validation_macro_f1": 0.21356209150326796,
+      "validation_accuracy": 0.26666666666666666,
+      "validation_log_loss": 3.2065011895666684,
+      "seconds": 0.08208155632019043
+    },
+    "logistic_text": {
+      "validation_macro_f1": 1.0,
+      "validation_accuracy": 1.0,
+      "validation_log_loss": 0.5714921116017593,
+      "seconds": 0.11668682098388672
+    },
+    "logistic_fusion": {
+      "validation_macro_f1": 1.0,
+      "validation_accuracy": 1.0,
+      "validation_log_loss": 0.026684802171091367,
+      "seconds": 0.16760540008544922
+    },
+    "neural_video": {
+      "validation_macro_f1": 1.0,
+      "validation_accuracy": 1.0,
+      "validation_log_loss": 6.730374685942214e-05,
+      "seconds": 16.205078125,
+      "best_epoch": 208,
+      "parameters": 72005
+    },
+    "neural_audio": {
+      "validation_macro_f1": 0.2818070818070818,
+      "validation_accuracy": 0.3,
+      "validation_log_loss": 1.5662473906106507,
+      "seconds": 1.6988041400909424,
+      "best_epoch": 10,
+      "parameters": 15813
+    },
+    "neural_text": {
+      "validation_macro_f1": 1.0,
+      "validation_accuracy": 1.0,
+      "validation_log_loss": 1.3505259011492594e-05,
+      "seconds": 13.187607526779175,
+      "best_epoch": 146,
+      "parameters": 132677
+    },
+    "neural_fusion": {
+      "validation_macro_f1": 1.0,
+      "validation_accuracy": 1.0,
+      "validation_log_loss": 1.6972670568798703e-05,
+      "seconds": 26.053072690963745,
+      "best_epoch": 204,
+      "parameters": 219717
+    },
+    "no_video": {
+      "validation_macro_f1": 1.0,
+      "validation_accuracy": 1.0,
+      "validation_log_loss": 4.113088318246224e-05,
+      "seconds": 20.282521724700928,
+      "best_epoch": 205,
+      "parameters": 148101
+    },
+    "no_audio": {
+      "validation_macro_f1": 1.0,
+      "validation_accuracy": 1.0,
+      "validation_log_loss": 1.6997712576150148e-05,
+      "seconds": 17.896595001220703,
+      "best_epoch": 145,
+      "parameters": 204293
+    },
+    "no_text": {
+      "validation_macro_f1": 1.0,
+      "validation_accuracy": 1.0,
+      "validation_log_loss": 0.0007052139233348578,
+      "seconds": 11.42808485031128,
+      "best_epoch": 131,
+      "parameters": 87429
+    }
+  },
+  "total_seconds": 107.30553650856018
+}

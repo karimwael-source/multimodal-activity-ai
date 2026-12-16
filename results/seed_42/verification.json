@@ -1,0 +1,167 @@
+{
+  "status": "PASS",
+  "samples": 149,
+  "source_groups": 149,
+  "model_checks": 13,
+  "duplicate_video_hashes": 0,
+  "checkpoint_results": [
+    {
+      "seed": 42,
+      "model": "logistic_audio",
+      "max_probability_difference": 1.1102230246251565e-16,
+      "metrics": {
+        "accuracy": 0.4666666666666667,
+        "macro_f1": 0.46673326673326676,
+        "macro_precision": 0.47714285714285715,
+        "macro_recall": 0.4666666666666666,
+        "macro_ovr_auc": 0.6125
+      }
+    },
+    {
+      "seed": 42,
+      "model": "logistic_fusion",
+      "max_probability_difference": 1.1102230246251565e-16,
+      "metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_ovr_auc": 1.0
+      }
+    },
+    {
+      "seed": 42,
+      "model": "logistic_text",
+      "max_probability_difference": 1.1102230246251565e-16,
+      "metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_ovr_auc": 1.0
+      }
+    },
+    {
+      "seed": 42,
+      "model": "logistic_video",
+      "max_probability_difference": 2.220446049250313e-16,
+      "metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_ovr_auc": 1.0
+      }
+    },
+    {
+      "seed": 42,
+      "model": "neural_audio",
+      "max_probability_difference": 1.4272689807803829e-08,
+      "metrics": {
+        "accuracy": 0.26666666666666666,
+        "macro_f1": 0.26555555555555554,
+        "macro_precision": 0.2955555555555555,
+        "macro_recall": 0.26666666666666666,
+        "macro_ovr_auc": 0.6527777777777779
+      }
+    },
+    {
+      "seed": 42,
+      "model": "neural_fusion",
+      "max_probability_difference": 2.874755855586386e-08,
+      "metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_ovr_auc": 1.0
+      }
+    },
+    {
+      "seed": 42,
+      "model": "neural_text",
+      "max_probability_difference": 2.9394531253501555e-08,
+      "metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_ovr_auc": 1.0
+      }
+    },
+    {
+      "seed": 42,
+      "model": "neural_video",
+      "max_probability_difference": 2.9394531253501555e-08,
+      "metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_ovr_auc": 1.0
+      }
+    },
+    {
+      "seed": 42,
+      "model": "no_audio",
+      "max_probability_difference": 2.9394531253501555e-08,
+      "metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_ovr_auc": 1.0
+      }
+    },
+    {
+      "seed": 42,
+      "model": "no_text",
+      "max_probability_difference": 2.854309077982009e-08,
+      "metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_ovr_auc": 1.0
+      }
+    },
+    {
+      "seed": 42,
+      "model": "no_video",
+      "max_probability_difference": 2.9394531253501555e-08,
+      "metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_ovr_auc": 1.0
+      }
+    },
+    {
+      "seed": 43,
+      "model": "neural_fusion",
+      "max_probability_difference": 2.9394531253501555e-08,
+      "metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_ovr_auc": 1.0
+      }
+    },
+    {
+      "seed": 44,
+      "model": "neural_fusion",
+      "max_probability_difference": 2.9394531253501555e-08,
+      "metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_ovr_auc": 1.0
+      }
+    }
+  ],
+  "manifest_sha256": "6e07bee878be1b8c31a01d6d7cef3608e246cbe6038b7a6c39903069e16e478b",
+  "feature_cache_sha256": "ba2bea087d9620b3d07ee1c16e8aa134ac219571d70f76354a17c9853dd890d3"
+}

@@ -1,0 +1,212 @@
+{
+  "changing_tire": [
+    {
+      "term": "tire",
+      "coefficient": 0.9035385528539197
+    },
+    {
+      "term": "jack",
+      "coefficient": 0.8884249248897684
+    },
+    {
+      "term": "wheel",
+      "coefficient": 0.7391797349815028
+    },
+    {
+      "term": "nuts",
+      "coefficient": 0.6973413177526856
+    },
+    {
+      "term": "spare",
+      "coefficient": 0.6373327851895797
+    },
+    {
+      "term": "lug",
+      "coefficient": 0.5692396166063673
+    },
+    {
+      "term": "lug nuts",
+      "coefficient": 0.4750423482075466
+    },
+    {
+      "term": "nut",
+      "coefficient": 0.46276746529341384
+    },
+    {
+      "term": "tighten",
+      "coefficient": 0.46198285568665337
+    },
+    {
+      "term": "flat",
+      "coefficient": 0.4584796859765015
+    }
+  ],
+  "coffee": [
+    {
+      "term": "coffee",
+      "coefficient": 1.1882559134590802
+    },
+    {
+      "term": "espresso",
+      "coefficient": 0.6230592541920077
+    },
+    {
+      "term": "heat",
+      "coefficient": 0.5614651082021002
+    },
+    {
+      "term": "stove",
+      "coefficient": 0.5342277185302912
+    },
+    {
+      "term": "water",
+      "coefficient": 0.5281377936736121
+    },
+    {
+      "term": "filter",
+      "coefficient": 0.48431585442948333
+    },
+    {
+      "term": "brew",
+      "coefficient": 0.4000040509691117
+    },
+    {
+      "term": "chamber",
+      "coefficient": 0.3922389473551346
+    },
+    {
+      "term": "moka",
+      "coefficient": 0.36702833534063317
+    },
+    {
+      "term": "valve",
+      "coefficient": 0.34921283793608515
+    }
+  ],
+  "cpr": [
+    {
+      "term": "chest",
+      "coefficient": 0.925610551527877
+    },
+    {
+      "term": "compressions",
+      "coefficient": 0.7645751427337577
+    },
+    {
+      "term": "breaths",
+      "coefficient": 0.6236798280171222
+    },
+    {
+      "term": "breathing",
+      "coefficient": 0.6190936663839977
+    },
+    {
+      "term": "30",
+      "coefficient": 0.5211312384573616
+    },
+    {
+      "term": "airway",
+      "coefficient": 0.49853579547260624
+    },
+    {
+      "term": "mouth",
+      "coefficient": 0.44705584559759404
+    },
+    {
+      "term": "911",
+      "coefficient": 0.446888928922588
+    },
+    {
+      "term": "head",
+      "coefficient": 0.4009775368557217
+    },
+    {
+      "term": "response",
+      "coefficient": 0.39500265459283324
+    }
+  ],
+  "jump_car": [
+    {
+      "term": "battery",
+      "coefficient": 0.9349626047039228
+    },
+    {
+      "term": "positive",
+      "coefficient": 0.6941151944443341
+    },
+    {
+      "term": "negative",
+      "coefficient": 0.6789235901622671
+    },
+    {
+      "term": "dead",
+      "coefficient": 0.6386329086328894
+    },
+    {
+      "term": "red",
+      "coefficient": 0.6355164519056452
+    },
+    {
+      "term": "cable",
+      "coefficient": 0.6318440343295187
+    },
+    {
+      "term": "black",
+      "coefficient": 0.5881111871168512
+    },
+    {
+      "term": "cables",
+      "coefficient": 0.5572289171770265
+    },
+    {
+      "term": "car",
+      "coefficient": 0.5444263954074565
+    },
+    {
+      "term": "terminal",
+      "coefficient": 0.5093542177284687
+    }
+  ],
+  "repot": [
+    {
+      "term": "soil",
+      "coefficient": 1.1637160143535297
+    },
+    {
+      "term": "plant",
+      "coefficient": 1.1285307334736812
+    },
+    {
+      "term": "roots",
+      "coefficient": 0.8018448975279816
+    },
+    {
+      "term": "pot",
+      "coefficient": 0.6756646067979877
+    },
+    {
+      "term": "potting",
+      "coefficient": 0.4771057425915799
+    },
+    {
+      "term": "container",
+      "coefficient": 0.44560353799284963
+    },
+    {
+      "term": "new",
+      "coefficient": 0.3810270772252827
+    },
+    {
+      "term": "plants",
+      "coefficient": 0.3415548036674755
+    },
+    {
+      "term": "little bit",
+      "coefficient": 0.3401473206032317
+    },
+    {
+      "term": "grow",
+      "coefficient": 0.3229393828520729
+    }
+  ]
+}

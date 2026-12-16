@@ -1,0 +1,14 @@
+{
+  "notebook_url": "https://colab.research.google.com/drive/1Su2ZPSYWw_TFcWeEIQbcTY_kiHEQASnq",
+  "execution": "Official googlecolab/colab-mcp, actual Google Compute Engine runtime",
+  "python": "3.13.18",
+  "numpy": "2.2.6",
+  "pytorch": "2.14.1+cpu",
+  "sklearn": "1.7.2",
+  "raw_media_reextracted_in_colab": false,
+  "classifiers_retrained_in_colab": true,
+  "test_contracts_passed": 11,
+  "model_replays_passed": 13,
+  "same_feature_cache_and_manifest_verified": true,
+  "files_exported": 38
+}

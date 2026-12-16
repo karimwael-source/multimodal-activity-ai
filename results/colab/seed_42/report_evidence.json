@@ -1,0 +1,1290 @@
+{
+  "author": {
+    "name": "Ahmed Barakat",
+    "student_id": "202200168"
+  },
+  "dataset": {
+    "classes": [
+      "changing_tire",
+      "coffee",
+      "cpr",
+      "jump_car",
+      "repot"
+    ],
+    "advertised_source_videos": 150,
+    "source_videos": 149,
+    "retained": 149,
+    "excluded": [
+      {
+        "id": "repot_0026",
+        "task": "repot",
+        "reason": "Absent from the official corrected archive; no synthetic substitute or alternative source used."
+      }
+    ],
+    "feature_shapes": {
+      "video": [
+        149,
+        1052
+      ],
+      "audio": [
+        149,
+        174
+      ]
+    },
+    "cnn": "torchvision ResNet18 IMAGENET1K_V1, frozen, global pooled 512 values, temporal mean+std",
+    "optical_flow": "Farneback on adjacent frames at 32 uniformly spaced anchors; 14 descriptors mean+std (28). Resolution 112x112.",
+    "audio": "Original soundtrack to mono 16kHz; 40 MFCC+40 deltas+7 spectral descriptors, mean+std=174; FFT1024 hop512 mel64.",
+    "text": "Matching manual speech subtitles; corrected CPR erratum. No metadata labels/names appended.",
+    "local_subtitle_correction": "changing_tire_0020 manual SRT retained original-clock timestamps: subtract publisher source-start offset 80s; preserve original and corrected sidecar.",
+    "duration_tolerance": "Audio/video duration difference <=max(3s,3% of video duration). changing_tire_0012 source video is about6.5s longer than its audio; original streams retained.",
+    "device": "cuda",
+    "seconds": 33.86844205856323,
+    "seed": 42,
+    "speaker_independence": false,
+    "versions": {
+      "torch": "2.5.1+cu121",
+      "torchvision": "0.20.1+cu121",
+      "opencv": "4.10.0",
+      "librosa": "0.11.0",
+      "numpy": "1.26.4"
+    },
+    "ffmpeg": "C:\\Users\\barak\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1.1-full_build\\bin\\ffmpeg.EXE"
+  },
+  "source_provenance": {
+    "dataset": "NIV / Narrated Instruction Videos",
+    "paper": "https://arxiv.org/abs/1506.09215",
+    "publisher_page": "https://www.di.ens.fr/willow/research/instructionvideos/",
+    "retrieved_utc": "2026-11-29T18:11:36Z",
+    "files": [
+      {
+        "url": "https://www.di.ens.fr/willow/research/instructionvideos/data_new.tar.gz",
+        "file": "data\\source\\data_new.tar.gz",
+        "bytes": 2551237632,
+        "sha256": "5ef963697e04f58e3874c1d1fce4b4fb5b30cd29f3934d94520592a3245fe519"
+      },
+      {
+        "url": "https://www.di.ens.fr/willow/research/instructionvideos/manual_cpr.tar.gz",
+        "file": "data\\source\\manual_cpr.tar.gz",
+        "bytes": 27742,
+        "sha256": "0ea3cf14bfae84a10b8af90f8756a9ee1e8fb5d7b9d9ad108cfda82a1f4f32b5"
+      },
+      {
+        "url": "https://www.di.ens.fr/willow/research/instructionvideos/changing_tire.txt",
+        "file": "data\\source\\changing_tire.txt",
+        "bytes": 2640,
+        "sha256": "c69b5282274e3fd934a159c48ad774c301ca5d5defcb6b3bedcb4add8464da35"
+      },
+      {
+        "url": "https://www.di.ens.fr/willow/research/instructionvideos/coffee.txt",
+        "file": "data\\source\\coffee.txt",
+        "bytes": 2437,
+        "sha256": "5e907c562be677e14db23367737663e1e22781ab6ef3ac1e1e28de95d049bbd9"
+      }
+    ],
+    "license_scope": "Repository code is MIT. No separate explicit raw-video redistribution license was identified on the official release page. Raw source recordings are not asserted to be MIT or public domain.",
+    "use": "Official public research release used locally for educational analysis with attribution.",
+    "redistribution": "Deliver source URLs, checksums, acquisition code and own experimental outputs. Raw-media public rehosting is not authorized by a verified dataset license.",
+    "credit": "Jean-Baptiste Alayrac, Piotr Bojanowski, Nishant Agrawal, Josef Sivic, Ivan Laptev, Simon Lacoste-Julien; original video creators.",
+    "subtitle_erratum": "Use data/errata/cpr/manual instead of the original CPR manual subtitles.",
+    "source_group": "Original YouTube video ID. Speaker/channel independence is not established."
+  },
+  "cohort": {
+    "total": 149,
+    "unique_sources": 149,
+    "class_counts": {
+      "changing_tire": 30,
+      "coffee": 30,
+      "cpr": 30,
+      "jump_car": 30,
+      "repot": 29
+    },
+    "split_counts": {
+      "train": 89,
+      "validation": 30,
+      "test": 30
+    },
+    "duration_minutes": 443.97114833333336,
+    "exclusions": [
+      {
+        "id": "repot_0026",
+        "task": "repot",
+        "reason": "Absent from the official corrected archive; no synthetic substitute or alternative source used."
+      }
+    ],
+    "source_group_sizes": {
+      "1": 149
+    },
+    "max_recordings_per_source_group": 1,
+    "fps_distribution": {
+      "23.976": 9,
+      "24.0": 5,
+      "25.0": 37,
+      "29.97": 85,
+      "30.0": 12,
+      "59.94": 1
+    },
+    "identical_video_hash_duplicates": 0,
+    "subtitle_cues_outside_clip": 2,
+    "max_audio_video_duration_difference_seconds": 6.501187499999958,
+    "max_metadata_video_duration_difference_seconds": 6.519999999999982
+  },
+  "selection": {
+    "selected_model": "neural_text",
+    "best_unimodal": "neural_text",
+    "fusion_model": "neural_fusion",
+    "models": {
+      "logistic_video": {
+        "validation_macro_f1": 1.0,
+        "validation_accuracy": 1.0,
+        "validation_log_loss": 0.025870626699656105,
+        "seconds": 0.08166670799255371
+      },
+      "logistic_audio": {
+        "validation_macro_f1": 0.21356209150326796,
+        "validation_accuracy": 0.26666666666666666,
+        "validation_log_loss": 3.2065011895666684,
+        "seconds": 0.08208155632019043
+      },
+      "logistic_text": {
+        "validation_macro_f1": 1.0,
+        "validation_accuracy": 1.0,
+        "validation_log_loss": 0.5714921116017593,
+        "seconds": 0.11668682098388672
+      },
+      "logistic_fusion": {
+        "validation_macro_f1": 1.0,
+        "validation_accuracy": 1.0,
+        "validation_log_loss": 0.026684802171091367,
+        "seconds": 0.16760540008544922
+      },
+      "neural_video": {
+        "validation_macro_f1": 1.0,
+        "validation_accuracy": 1.0,
+        "validation_log_loss": 6.730374685942214e-05,
+        "seconds": 16.205078125,
+        "best_epoch": 208,
+        "parameters": 72005
+      },
+      "neural_audio": {
+        "validation_macro_f1": 0.2818070818070818,
+        "validation_accuracy": 0.3,
+        "validation_log_loss": 1.5662473906106507,
+        "seconds": 1.6988041400909424,
+        "best_epoch": 10,
+        "parameters": 15813
+      },
+      "neural_text": {
+        "validation_macro_f1": 1.0,
+        "validation_accuracy": 1.0,
+        "validation_log_loss": 1.3505259011492594e-05,
+        "seconds": 13.187607526779175,
+        "best_epoch": 146,
+        "parameters": 132677
+      },
+      "neural_fusion": {
+        "validation_macro_f1": 1.0,
+        "validation_accuracy": 1.0,
+        "validation_log_loss": 1.6972670568798703e-05,
+        "seconds": 26.053072690963745,
+        "best_epoch": 204,
+        "parameters": 219717
+      },
+      "no_video": {
+        "validation_macro_f1": 1.0,
+        "validation_accuracy": 1.0,
+        "validation_log_loss": 4.113088318246224e-05,
+        "seconds": 20.282521724700928,
+        "best_epoch": 205,
+        "parameters": 148101
+      },
+      "no_audio": {
+        "validation_macro_f1": 1.0,
+        "validation_accuracy": 1.0,
+        "validation_log_loss": 1.6997712576150148e-05,
+        "seconds": 17.896595001220703,
+        "best_epoch": 145,
+        "parameters": 204293
+      },
+      "no_text": {
+        "validation_macro_f1": 1.0,
+        "validation_accuracy": 1.0,
+        "validation_log_loss": 0.0007052139233348578,
+        "seconds": 11.42808485031128,
+        "best_epoch": 131,
+        "parameters": 87429
+      }
+    },
+    "total_seconds": 107.30553650856018
+  },
+  "metrics": {
+    "logistic_audio": {
+      "n": 30,
+      "accuracy": 0.4666666666666667,
+      "accuracy_wilson_low": 0.30232388907699753,
+      "accuracy_wilson_high": 0.638577003801267,
+      "macro_precision": 0.47714285714285715,
+      "macro_recall": 0.4666666666666666,
+      "macro_f1": 0.46673326673326676,
+      "macro_ovr_auc": 0.6125,
+      "log_loss": 2.5291518081026045,
+      "brier_multiclass": 0.9110051725386641,
+      "confusion_matrix": [
+        [
+          2,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          4,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          3
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 0.2857142857142857,
+          "recall": 0.3333333333333333,
+          "f1": 0.3076923076923077,
+          "support": 6
+        },
+        {
+          "label": 1,
+          "precision": 0.5,
+          "recall": 0.6666666666666666,
+          "f1": 0.5714285714285714,
+          "support": 6
+        },
+        {
+          "label": 2,
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1": 0.5454545454545454,
+          "support": 6
+        },
+        {
+          "label": 3,
+          "precision": 0.4,
+          "recall": 0.3333333333333333,
+          "f1": 0.36363636363636365,
+          "support": 6
+        },
+        {
+          "label": 4,
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1": 0.5454545454545454,
+          "support": 6
+        }
+      ]
+    },
+    "logistic_fusion": {
+      "n": 30,
+      "accuracy": 1.0,
+      "accuracy_wilson_low": 0.8864866068260312,
+      "accuracy_wilson_high": 0.9999999999999999,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "macro_ovr_auc": 1.0,
+      "log_loss": 0.03849205043119844,
+      "brier_multiclass": 0.013865808429071496,
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        }
+      ]
+    },
+    "logistic_text": {
+      "n": 30,
+      "accuracy": 1.0,
+      "accuracy_wilson_low": 0.8864866068260312,
+      "accuracy_wilson_high": 0.9999999999999999,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "macro_ovr_auc": 1.0,
+      "log_loss": 0.6063525052096566,
+      "brier_multiclass": 0.26059007287839425,
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        }
+      ]
+    },
+    "logistic_video": {
+      "n": 30,
+      "accuracy": 1.0,
+      "accuracy_wilson_low": 0.8864866068260312,
+      "accuracy_wilson_high": 0.9999999999999999,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "macro_ovr_auc": 1.0,
+      "log_loss": 0.037243723564365644,
+      "brier_multiclass": 0.010570640626918103,
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        }
+      ]
+    },
+    "neural_audio": {
+      "n": 30,
+      "accuracy": 0.3333333333333333,
+      "accuracy_wilson_low": 0.19230498083676134,
+      "accuracy_wilson_high": 0.5121994835545616,
+      "macro_precision": 0.3311111111111111,
+      "macro_recall": 0.3333333333333333,
+      "macro_f1": 0.3211544011544011,
+      "macro_ovr_auc": 0.6902777777777779,
+      "log_loss": 1.4985870674932917,
+      "brier_multiclass": 0.7551884587845303,
+      "confusion_matrix": [
+        [
+          0,
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          3,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        },
+        {
+          "label": 1,
+          "precision": 0.5,
+          "recall": 0.6666666666666666,
+          "f1": 0.5714285714285714,
+          "support": 6
+        },
+        {
+          "label": 2,
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1": 0.5454545454545454,
+          "support": 6
+        },
+        {
+          "label": 3,
+          "precision": 0.3333333333333333,
+          "recall": 0.16666666666666666,
+          "f1": 0.2222222222222222,
+          "support": 6
+        },
+        {
+          "label": 4,
+          "precision": 0.2222222222222222,
+          "recall": 0.3333333333333333,
+          "f1": 0.26666666666666666,
+          "support": 6
+        }
+      ]
+    },
+    "neural_fusion": {
+      "n": 30,
+      "accuracy": 1.0,
+      "accuracy_wilson_low": 0.8864866068260312,
+      "accuracy_wilson_high": 0.9999999999999999,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "macro_ovr_auc": 1.0,
+      "log_loss": 2.7525791472375504e-05,
+      "brier_multiclass": 5.457594796748984e-09,
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        }
+      ]
+    },
+    "neural_text": {
+      "n": 30,
+      "accuracy": 1.0,
+      "accuracy_wilson_low": 0.8864866068260312,
+      "accuracy_wilson_high": 0.9999999999999999,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "macro_ovr_auc": 1.0,
+      "log_loss": 0.00011946944277521591,
+      "brier_multiclass": 3.420666387540597e-07,
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        }
+      ]
+    },
+    "neural_video": {
+      "n": 30,
+      "accuracy": 1.0,
+      "accuracy_wilson_low": 0.8864866068260312,
+      "accuracy_wilson_high": 0.9999999999999999,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "macro_ovr_auc": 1.0,
+      "log_loss": 0.000467540088615818,
+      "brier_multiclass": 6.076363712316585e-06,
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        }
+      ]
+    },
+    "no_audio": {
+      "n": 30,
+      "accuracy": 1.0,
+      "accuracy_wilson_low": 0.8864866068260312,
+      "accuracy_wilson_high": 0.9999999999999999,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "macro_ovr_auc": 1.0,
+      "log_loss": 5.8874066663238446e-05,
+      "brier_multiclass": 4.930908935758557e-08,
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        }
+      ]
+    },
+    "no_text": {
+      "n": 30,
+      "accuracy": 1.0,
+      "accuracy_wilson_low": 0.8864866068260312,
+      "accuracy_wilson_high": 0.9999999999999999,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "macro_ovr_auc": 1.0,
+      "log_loss": 0.005107917737965577,
+      "brier_multiclass": 0.0010017479010255553,
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        }
+      ]
+    },
+    "no_video": {
+      "n": 30,
+      "accuracy": 1.0,
+      "accuracy_wilson_low": 0.8864866068260312,
+      "accuracy_wilson_high": 0.9999999999999999,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "macro_ovr_auc": 1.0,
+      "log_loss": 0.0001053940757070653,
+      "brier_multiclass": 1.8048269567492276e-07,
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        },
+        {
+          "label": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6
+        }
+      ]
+    }
+  },
+  "macro_f1_intervals": {
+    "logistic_audio": {
+      "low": 0.27955258467023175,
+      "high": 0.6295249750249751,
+      "replicates": 1000
+    },
+    "logistic_fusion": {
+      "low": 1.0,
+      "high": 1.0,
+      "replicates": 1000
+    },
+    "logistic_text": {
+      "low": 1.0,
+      "high": 1.0,
+      "replicates": 1000
+    },
+    "logistic_video": {
+      "low": 1.0,
+      "high": 1.0,
+      "replicates": 1000
+    },
+    "neural_audio": {
+      "low": 0.17997143499775078,
+      "high": 0.45557943690296626,
+      "replicates": 1000
+    },
+    "neural_fusion": {
+      "low": 1.0,
+      "high": 1.0,
+      "replicates": 1000
+    },
+    "neural_text": {
+      "low": 1.0,
+      "high": 1.0,
+      "replicates": 1000
+    },
+    "neural_video": {
+      "low": 1.0,
+      "high": 1.0,
+      "replicates": 1000
+    },
+    "no_audio": {
+      "low": 1.0,
+      "high": 1.0,
+      "replicates": 1000
+    },
+    "no_text": {
+      "low": 1.0,
+      "high": 1.0,
+      "replicates": 1000
+    },
+    "no_video": {
+      "low": 1.0,
+      "high": 1.0,
+      "replicates": 1000
+    }
+  },
+  "paired_fusion_vs_validation_selected_unimodal": {
+    "fusion_macro_f1": {
+      "low": 1.0,
+      "high": 1.0,
+      "replicates": 2000
+    },
+    "baseline_macro_f1": {
+      "low": 1.0,
+      "high": 1.0,
+      "replicates": 2000
+    },
+    "macro_f1_difference": {
+      "low": 0.0,
+      "high": 0.0,
+      "replicates": 2000
+    },
+    "accuracy_difference": {
+      "low": 0.0,
+      "high": 0.0,
+      "replicates": 2000
+    }
+  },
+  "seed_sensitivity": [
+    {
+      "seed": 42,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "macro_ovr_auc": 1.0,
+      "log_loss": 2.7525791472375504e-05
+    },
+    {
+      "seed": 43,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "macro_ovr_auc": 1.0,
+      "log_loss": 2.7376483923760025e-05
+    },
+    {
+      "seed": 44,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "macro_ovr_auc": 1.0,
+      "log_loss": 3.931515118889807e-05
+    }
+  ],
+  "limitations": [
+    "Only 150 public instructional recordings and five broad activities; scores do not establish fine-grained action recognition.",
+    "Source-video independence is enforced; repeated speakers/channels may remain because verified speaker IDs are unavailable.",
+    "Natural speech often names the activity: text shortcuts are plausible, and fusion need not outperform text.",
+    "Small test cohort: bootstrap intervals condition on this split and fitted models; no operational deployment claim.",
+    "Percentile bootstrap may collapse at perfect empirical accuracy/F1; Wilson accuracy limits are also reported and do not imply population perfection.",
+    "ImageNet pretraining transfers object/scene features, and frozen CNN embeddings can encode scene context rather than movement.",
+    "Optical flow is adjacent-frame displacement at native FPS; camera motion and varying frame rates affect its magnitude.",
+    "Wilson accuracy limits are nominal binomial limits; multiple correlated clips per original source would weaken their independence assumption.",
+    "Narration can precede visible actions; whole-recording aggregation is coarsely aligned, not frame-level synchronization.",
+    "Softmax probabilities are not separately calibrated.",
+    "Original recordings are not labeled MIT; public raw-media redistribution license was not verified."
+  ],
+  "figure_paths": [
+    "results/seed_42/figures/cohort.png",
+    "results/seed_42/figures/confusion_matrices.png",
+    "results/seed_42/figures/learning_curves.png",
+    "results/seed_42/figures/model_comparison.png",
+    "results/seed_42/figures/roc.png",
+    "results/seed_42/figures/text_features.png"
+  ]
+}

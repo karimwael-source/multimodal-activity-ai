@@ -1,0 +1,28 @@
+{
+  "fusion": "neural_fusion",
+  "baseline": "neural_text",
+  "baseline_selection": "Validation macro-F1 then validation log loss; frozen before test",
+  "method": "Paired stratified source-video bootstrap; preserves the number of source groups in each class; conditional on fitted models and this split.",
+  "intervals": {
+    "fusion_macro_f1": {
+      "low": 1.0,
+      "high": 1.0,
+      "replicates": 2000
+    },
+    "baseline_macro_f1": {
+      "low": 1.0,
+      "high": 1.0,
+      "replicates": 2000
+    },
+    "macro_f1_difference": {
+      "low": 0.0,
+      "high": 0.0,
+      "replicates": 2000
+    },
+    "accuracy_difference": {
+      "low": 0.0,
+      "high": 0.0,
+      "replicates": 2000
+    }
+  }
+}

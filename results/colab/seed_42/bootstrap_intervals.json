@@ -1,0 +1,57 @@
+{
+  "logistic_audio": {
+    "low": 0.27955258467023175,
+    "high": 0.6295249750249751,
+    "replicates": 1000
+  },
+  "logistic_fusion": {
+    "low": 1.0,
+    "high": 1.0,
+    "replicates": 1000
+  },
+  "logistic_text": {
+    "low": 1.0,
+    "high": 1.0,
+    "replicates": 1000
+  },
+  "logistic_video": {
+    "low": 1.0,
+    "high": 1.0,
+    "replicates": 1000
+  },
+  "neural_audio": {
+    "low": 0.17997143499775078,
+    "high": 0.45557943690296626,
+    "replicates": 1000
+  },
+  "neural_fusion": {
+    "low": 1.0,
+    "high": 1.0,
+    "replicates": 1000
+  },
+  "neural_text": {
+    "low": 1.0,
+    "high": 1.0,
+    "replicates": 1000
+  },
+  "neural_video": {
+    "low": 1.0,
+    "high": 1.0,
+    "replicates": 1000
+  },
+  "no_audio": {
+    "low": 1.0,
+    "high": 1.0,
+    "replicates": 1000
+  },
+  "no_text": {
+    "low": 1.0,
+    "high": 1.0,
+    "replicates": 1000
+  },
+  "no_video": {
+    "low": 1.0,
+    "high": 1.0,
+    "replicates": 1000
+  }
+}

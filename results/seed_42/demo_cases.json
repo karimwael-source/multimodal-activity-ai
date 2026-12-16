@@ -1,0 +1,101 @@
+{
+  "mode": "Saved held-out prediction replay; raw-media CLI is separately verified.",
+  "selection": "First source-ID-sorted test recording per class, then every fusion error, duplicates removed.",
+  "cases": [
+    {
+      "id": "changing_tire_0007",
+      "source_group": "JHGkSS_paIw",
+      "original_url": "https://www.youtube.com/watch?v=JHGkSS_paIw",
+      "observed_activity": "changing_tire",
+      "predicted_activity": "changing_tire",
+      "probabilities": {
+        "changing_tire": 0.9999838,
+        "coffee": 2.2626782e-06,
+        "cpr": 4.953317e-06,
+        "jump_car": 3.6529877e-06,
+        "repot": 5.2288374e-06
+      },
+      "thumbnail": "data/processed/thumbnails/changing_tire_0007.jpg",
+      "transcript_excerpt": "You can change the wheel yourself. Everything you need is in the bot: spare wheel, jack and wheel brace. There's also a socket to fit a locking bolts on other wheels. Start by slacking in each bolt by half a turn. Locate the jack at the mounting point as shown in the owners manual and lift the car so the wheel is clear of the ground. Remove the bolts and then the wheel. Most of the spares nowadays are space savers. They must only be used to get to the nearest car repair a and a maximum speed limit applies. Place the spare wheel in position and hand tighten the bolts. Moderately tight each bolt",
+      "duration_seconds": 59.96,
+      "audio_seconds": 60.00325,
+      "split": "test"
+    },
+    {
+      "id": "coffee_0010",
+      "source_group": "dXDZKzZnBQk",
+      "original_url": "https://www.youtube.com/watch?v=dXDZKzZnBQk",
+      "observed_activity": "coffee",
+      "predicted_activity": "coffee",
+      "probabilities": {
+        "changing_tire": 8.1046727e-07,
+        "coffee": 0.9999875,
+        "cpr": 1.2322303e-06,
+        "jump_car": 1.8300253e-06,
+        "repot": 8.750334e-06
+      },
+      "thumbnail": "data/processed/thumbnails/coffee_0010.jpg",
+      "transcript_excerpt": "now what i do is I put this object here. I'm going to take one of my tablespoons that I use for my espresso macine. I can use a different one but this one is a bit easier to use. Then I'm going to take that, pour it here. I have a couple of skills that I use but I don't use them for coffee. I don't really use them at all. I like to think that human imperfection in things actually makes things taste better. I'm gonna add anothe spoon here I think. That's not too much. you know when I got this moka pot it said you're not supposed to tamp it down and I have a tamper for my espresso machine that i",
+      "duration_seconds": 245.97906666666668,
+      "audio_seconds": 246.02125,
+      "split": "test"
+    },
+    {
+      "id": "cpr_0003",
+      "source_group": "9bJLK3LK5OA",
+      "original_url": "https://www.youtube.com/watch?v=9bJLK3LK5OA",
+      "observed_activity": "cpr",
+      "predicted_activity": "cpr",
+      "probabilities": {
+        "changing_tire": 1.9117467e-06,
+        "coffee": 2.6936204e-06,
+        "cpr": 0.99999297,
+        "jump_car": 9.527458e-07,
+        "repot": 1.4627917e-06
+      },
+      "thumbnail": "data/processed/thumbnails/cpr_0003.jpg",
+      "transcript_excerpt": "step 1: check. when you check the scene you want to make sure that it is safe for you. you wanna make sure you do not become another victim. so i'll check for safety. then check for the number of victims. how many victims you have. clues as to what could have happened. look around for other bystanders who can help you. go to the victim and find out if they are unconscious. best way to find out if a victim is conscious or not is you talk to them. they don't respond, you tap them. Tap and shout and see if they respond to you. step 2 call. if they are unconscious or in any other life-threatening ",
+      "duration_seconds": 247.9477,
+      "audio_seconds": 248.0065625,
+      "split": "test"
+    },
+    {
+      "id": "jump_car_0013",
+      "source_group": "ItHN0y1Nu7A",
+      "original_url": "https://www.youtube.com/watch?v=ItHN0y1Nu7A",
+      "observed_activity": "jump_car",
+      "predicted_activity": "jump_car",
+      "probabilities": {
+        "changing_tire": 2.1712544e-06,
+        "coffee": 1.1885925e-06,
+        "cpr": 1.3575653e-06,
+        "jump_car": 0.99998236,
+        "repot": 1.2845348e-05
+      },
+      "thumbnail": "data/processed/thumbnails/jump_car_0013.jpg",
+      "transcript_excerpt": "you will notice we have our cars parked head to heda not touching. both turned off in park and on a flat surface. that is the Safe way to begin the process of getting your battery and get your car going. here are jumper cables. there's four connection points and I'm gonna show you the proper order in which to connect the jumper cables. notice that the red cables are for the positive connections and the black handled cables are for the negative connections. look at your batteries very closely. very easy to find the positive and negative cables. it's either going to be marked on the battery or w",
+      "duration_seconds": 174.00716666666668,
+      "audio_seconds": 174.001625,
+      "split": "test"
+    },
+    {
+      "id": "repot_0007",
+      "source_group": "J5dzTksZ9OM",
+      "original_url": "https://www.youtube.com/watch?v=J5dzTksZ9OM",
+      "observed_activity": "repot",
+      "predicted_activity": "repot",
+      "probabilities": {
+        "changing_tire": 4.5416527e-06,
+        "coffee": 2.5496443e-06,
+        "cpr": 1.4409584e-06,
+        "jump_car": 6.7962437e-06,
+        "repot": 0.9999846
+      },
+      "thumbnail": "data/processed/thumbnails/repot_0007.jpg",
+      "transcript_excerpt": "so the first thing you need to do is take your plant out of the pot and sometimes that can be pretty tricky to get the plant out of the pot. if it's in a plastic nursery container you can give the pot a few squeezes to loosen it up. if that's not working you can flip the pot upside down support it with one hand and then bang it on the side. that usually lets you pull it off. when you have roots that are really rootbound like this we need to loosen them up so they are not all coiled. if you just go ahead and plant it in the next pot they will keep coiling around. so what you do is you just star",
+      "duration_seconds": 171.9718,
+      "audio_seconds": 172.0163125,
+      "split": "test"
+    }
+  ]
+}
