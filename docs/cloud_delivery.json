@@ -1,0 +1,24 @@
+{
+  "drive_folder_id": "1Ncl9j9zz5tSogJ7I9bM8_wlVu4fDyWUO",
+  "drive_folder_url": "https://drive.google.com/drive/folders/1Ncl9j9zz5tSogJ7I9bM8_wlVu4fDyWUO",
+  "colab_notebook_file_id": "1Su2ZPSYWw_TFcWeEIQbcTY_kiHEQASnq",
+  "colab_notebook_url": "https://colab.research.google.com/drive/1Su2ZPSYWw_TFcWeEIQbcTY_kiHEQASnq",
+  "colab_status": "Completed and verified: 11 contract tests and 13 checkpoint replays passed; measured results exported locally",
+  "submission_zip_uploaded": true,
+  "dataset_uploaded": false,
+  "sharing_permissions_changed": false,
+  "dataset_folder_id": "1TBKle77D6-9KjlVvRtQslsWvPmO8-88T",
+  "dataset_folder_url": "https://drive.google.com/drive/folders/1TBKle77D6-9KjlVvRtQslsWvPmO8-88T",
+  "dataset_status": "52 numbered parts uploading; incomplete until all receipts verified",
+  "alzheimer_colab_url": "https://colab.research.google.com/drive/1rkIcUJkNQPZxOkPfAGOzFfu5AFlohMbF",
+  "alzheimer_status": "Implementation only; genuine paired CN/MCI/AD cognitive data pending",
+  "authors": [
+    "Ahmed Barakat 202200168",
+    "Karim Wael 202202212"
+  ],
+  "submission_zip_file_id": "1ZP3ub-xnQUvqq7mhVqt-DeutDfRs0UIC",
+  "submission_zip_url": "https://drive.google.com/file/d/1ZP3ub-xnQUvqq7mhVqt-DeutDfRs0UIC/view",
+  "report_file_id": "1vU1uU0VsxeL2a5jwlE9mpIwWkwltU1tK",
+  "report_url": "https://docs.google.com/document/d/1vU1uU0VsxeL2a5jwlE9mpIwWkwltU1tK/edit",
+  "colab_models_exported_and_verified": true
+}
