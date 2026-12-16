@@ -1,0 +1,47 @@
+{
+  "classes": [
+    "changing_tire",
+    "coffee",
+    "cpr",
+    "jump_car",
+    "repot"
+  ],
+  "advertised_source_videos": 150,
+  "source_videos": 149,
+  "retained": 149,
+  "excluded": [
+    {
+      "id": "repot_0026",
+      "task": "repot",
+      "reason": "Absent from the official corrected archive; no synthetic substitute or alternative source used."
+    }
+  ],
+  "feature_shapes": {
+    "video": [
+      149,
+      1052
+    ],
+    "audio": [
+      149,
+      174
+    ]
+  },
+  "cnn": "torchvision ResNet18 IMAGENET1K_V1, frozen, global pooled 512 values, temporal mean+std",
+  "optical_flow": "Farneback on adjacent frames at 32 uniformly spaced anchors; 14 descriptors mean+std (28). Resolution 112x112.",
+  "audio": "Original soundtrack to mono 16kHz; 40 MFCC+40 deltas+7 spectral descriptors, mean+std=174; FFT1024 hop512 mel64.",
+  "text": "Matching manual speech subtitles; corrected CPR erratum. No metadata labels/names appended.",
+  "local_subtitle_correction": "changing_tire_0020 manual SRT retained original-clock timestamps: subtract publisher source-start offset 80s; preserve original and corrected sidecar.",
+  "duration_tolerance": "Audio/video duration difference <=max(3s,3% of video duration). changing_tire_0012 source video is about6.5s longer than its audio; original streams retained.",
+  "device": "cuda",
+  "seconds": 33.86844205856323,
+  "seed": 42,
+  "speaker_independence": false,
+  "versions": {
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "opencv": "4.10.0",
+    "librosa": "0.11.0",
+    "numpy": "1.26.4"
+  },
+  "ffmpeg": "C:\\Users\\barak\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1.1-full_build\\bin\\ffmpeg.EXE"
+}
