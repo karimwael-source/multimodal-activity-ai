@@ -1,0 +1,38 @@
+{
+  "dataset": "NIV / Narrated Instruction Videos",
+  "paper": "https://arxiv.org/abs/1506.09215",
+  "publisher_page": "https://www.di.ens.fr/willow/research/instructionvideos/",
+  "retrieved_utc": "2026-11-29T18:11:36Z",
+  "files": [
+    {
+      "url": "https://www.di.ens.fr/willow/research/instructionvideos/data_new.tar.gz",
+      "file": "data\\source\\data_new.tar.gz",
+      "bytes": 2551237632,
+      "sha256": "5ef963697e04f58e3874c1d1fce4b4fb5b30cd29f3934d94520592a3245fe519"
+    },
+    {
+      "url": "https://www.di.ens.fr/willow/research/instructionvideos/manual_cpr.tar.gz",
+      "file": "data\\source\\manual_cpr.tar.gz",
+      "bytes": 27742,
+      "sha256": "0ea3cf14bfae84a10b8af90f8756a9ee1e8fb5d7b9d9ad108cfda82a1f4f32b5"
+    },
+    {
+      "url": "https://www.di.ens.fr/willow/research/instructionvideos/changing_tire.txt",
+      "file": "data\\source\\changing_tire.txt",
+      "bytes": 2640,
+      "sha256": "c69b5282274e3fd934a159c48ad774c301ca5d5defcb6b3bedcb4add8464da35"
+    },
+    {
+      "url": "https://www.di.ens.fr/willow/research/instructionvideos/coffee.txt",
+      "file": "data\\source\\coffee.txt",
+      "bytes": 2437,
+      "sha256": "5e907c562be677e14db23367737663e1e22781ab6ef3ac1e1e28de95d049bbd9"
+    }
+  ],
+  "license_scope": "Repository code is MIT. No separate explicit raw-video redistribution license was identified on the official release page. Raw source recordings are not asserted to be MIT or public domain.",
+  "use": "Official public research release used locally for educational analysis with attribution.",
+  "redistribution": "Deliver source URLs, checksums, acquisition code and own experimental outputs. Raw-media public rehosting is not authorized by a verified dataset license.",
+  "credit": "Jean-Baptiste Alayrac, Piotr Bojanowski, Nishant Agrawal, Josef Sivic, Ivan Laptev, Simon Lacoste-Julien; original video creators.",
+  "subtitle_erratum": "Use data/errata/cpr/manual instead of the original CPR manual subtitles.",
+  "source_group": "Original YouTube video ID. Speaker/channel independence is not established."
+}
